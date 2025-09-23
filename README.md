@@ -82,12 +82,12 @@ source venv/bin/activate  # Linux/Mac</code></pre>
 
 <h2 id="screenshots">🖼 Hình ảnh minh họa</h2>
     <p align="center">
-        <img src="Ảnh minh họa(2).png" width="700" alt="Nhận diện khuôn mặt & mắt">
+        <img src="Ảnh minh họa (2).png" width="700" alt="Nhận diện khuôn mặt & mắt">
     </p>
 
 <h2 id="copyright">© Bản quyền</h2>
     <div align="center">
-        <p>© 2025 Lê Đại Gia Kiệt - Nhóm 11-CNTT_17-04, Khoa Công nghệ Thông tin, Đại học Đại Nam.</p>
+        <p>© 2025 Nguyễn Trung Hiếu - Nhóm 11-CNTT_17-04, Khoa Công nghệ Thông tin, Đại học Đại Nam.</p>
         <p>Được thực hiện bởi<br>
         <strong>Nhóm 11-CNTT_17-04 tại Đại học Đại Nam</strong></p>
         <p><strong>Email liên hệ:</strong> <a href="mailto:hieutrungngyen962005@gmail.com">hieutrungnguyen962005@gmail.com</a></p>
